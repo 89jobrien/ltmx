@@ -14,6 +14,10 @@ claude-transcripts = ["dep:ignore"]
 # because it reads *another application's* private data store -- see
 # `pieces.rs` and docs/adrs/ADR-013.
 pieces-archive = ["dep:tracing"]
+# Reads local git history via `gix`. Separate from `claude-transcripts`
+# because it is a distinct tier-0 source with its own dependency and its
+# own commit-to-chunk mapping -- see docs/adrs/ADR-015.
+git-history = ["dep:gix"]
 
 [dependencies]
 ltmx-domain.workspace = true
@@ -22,6 +26,7 @@ chrono.workspace = true
 thiserror.workspace = true
 ignore = { workspace = true, optional = true }
 tracing = { workspace = true, optional = true }
+gix = { workspace = true, optional = true }
 
 [dev-dependencies]
 tempfile.workspace = true

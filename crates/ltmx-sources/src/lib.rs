@@ -24,6 +24,12 @@ pub mod pieces;
 #[cfg(feature = "pieces-archive")]
 pub use pieces::{ArchiveReport, Field, PiecesArchiveReader, SkipReason};
 
+#[cfg(feature = "git-history")]
+pub mod git;
+
+#[cfg(feature = "git-history")]
+pub use git::{GitHistoryReader, GitHistoryReport, SkippedCommit};
+
 #[cfg(feature = "claude-transcripts")]
 /// Recursively finds files with `extension` beneath `root`.
 ///
