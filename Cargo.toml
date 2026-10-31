@@ -65,7 +65,7 @@ miette = { version = "7", features = ["fancy"] }
 thiserror = "2"
 clap = { version = "4", features = ["derive"] }
 ignore = "0.4"
-gix = { version = "0.90", default-features = false, features = ["revision"] }
+gix = { version = "0.90", default-features = false, features = ["revision", "sha1", "blob-diff"] }
 tempfile = "3"
 tracing = "0.1"
 tracing-subscriber = { version = "0.3", features = ["env-filter"] }
