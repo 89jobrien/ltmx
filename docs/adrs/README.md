@@ -10,22 +10,23 @@ usually what a later reader needs.
 
 ## Index
 
-| ADR                                                  | Status            | Decision                                                         |
-| ---------------------------------------------------- | ----------------- | ---------------------------------------------------------------- |
-| [001](ADR-001-tiered-activity-sourcing.md)           | Accepted          | Source activity from durable traces, not screen capture          |
-| [002](ADR-002-ports-live-in-domain.md)               | Accepted          | Ports live in `ltmx-domain`                                      |
-| [003](ADR-003-capability-tiers-are-feature-flags.md) | Accepted          | Capability tiers are feature flags                               |
-| [004](ADR-004-minimize-dependencies.md)              | Accepted          | Minimize dependencies                                            |
-| [005](ADR-005-spike-first-retrieval-decisions.md)    | Accepted          | Retrieval decisions are spike-driven, not assumed                |
-| [006](ADR-006-local-embeddings-via-ollama.md)        | Accepted          | Local embeddings via Ollama                                      |
-| [007](ADR-007-fuse-by-reciprocal-rank.md)            | Accepted          | Fuse retrievers by reciprocal rank                               |
-| [008](ADR-008-shared-chunks-and-object-safety.md)    | Accepted          | Shared chunks and object-safe bulk writes                        |
-| [009](ADR-009-hybrid-retriever-borrows-children.md)  | Accepted          | `HybridRetriever` borrows its children                           |
-| [010](ADR-010-legacy-ltm-data-is-unrecoverable.md)   | Superseded by 013 | ~~Legacy Pieces LTM data is unrecoverable~~ — **wrong, see 013** |
-| [011](ADR-011-diagnostics-in-binaries.md)            | Accepted          | Diagnostics in binaries, plain errors in libraries               |
-| [012](ADR-012-exact-cosine-search.md)                | Accepted          | Exact cosine search, no approximate index                        |
-| [013](ADR-013-legacy-data-is-recoverable.md)         | Accepted          | The legacy corpus is present and readable — 889 M chars of OCR   |
-| [014](ADR-014-embedding-cache.md)                    | Accepted          | Embeddings are cached on disk, keyed by text                     |
+| ADR                                                  | Status            | Decision                                                                  |
+| ---------------------------------------------------- | ----------------- | ------------------------------------------------------------------------- |
+| [001](ADR-001-tiered-activity-sourcing.md)           | Accepted          | Source activity from durable traces, not screen capture                   |
+| [002](ADR-002-ports-live-in-domain.md)               | Accepted          | Ports live in `ltmx-domain`                                               |
+| [003](ADR-003-capability-tiers-are-feature-flags.md) | Accepted          | Capability tiers are feature flags                                        |
+| [004](ADR-004-minimize-dependencies.md)              | Accepted          | Minimize dependencies                                                     |
+| [005](ADR-005-spike-first-retrieval-decisions.md)    | Accepted          | Retrieval decisions are spike-driven, not assumed                         |
+| [006](ADR-006-local-embeddings-via-ollama.md)        | Accepted          | Local embeddings via Ollama                                               |
+| [007](ADR-007-fuse-by-reciprocal-rank.md)            | Accepted          | Fuse retrievers by reciprocal rank                                        |
+| [008](ADR-008-shared-chunks-and-object-safety.md)    | Accepted          | Shared chunks and object-safe bulk writes                                 |
+| [009](ADR-009-hybrid-retriever-borrows-children.md)  | Accepted          | `HybridRetriever` borrows its children                                    |
+| [010](ADR-010-legacy-ltm-data-is-unrecoverable.md)   | Superseded by 013 | ~~Legacy Pieces LTM data is unrecoverable~~ — **wrong, see 013**          |
+| [011](ADR-011-diagnostics-in-binaries.md)            | Accepted          | Diagnostics in binaries, plain errors in libraries                        |
+| [012](ADR-012-exact-cosine-search.md)                | Accepted          | Exact cosine search, no approximate index                                 |
+| [013](ADR-013-legacy-data-is-recoverable.md)         | Accepted          | The legacy corpus is present and readable — 889 M chars of OCR            |
+| [014](ADR-014-embedding-cache.md)                    | Accepted          | Embeddings are cached on disk, keyed by text                              |
+| [015](ADR-015-git-and-notes-sourcing.md)             | Accepted          | Git and notes chunk per-commit/per-note; `work_prefix` needs generalizing |
 
 ## Reading order
 
