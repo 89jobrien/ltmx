@@ -27,6 +27,10 @@ pub use pieces::{ArchiveReport, Field, PiecesArchiveReader, SkipReason};
 #[cfg(feature = "git-history")]
 pub mod git;
 
+// `git::SkipReason` is deliberately not re-exported at the crate root: both
+// `pieces-archive` and `git-history` define their own `SkipReason` enum, and
+// re-exporting both would collide if a consumer enables both features at
+// once. Reach it via `ltmx_sources::git::SkipReason` instead.
 #[cfg(feature = "git-history")]
 pub use git::{GitHistoryReader, GitHistoryReport, SkippedCommit};
 
