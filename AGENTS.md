@@ -207,4 +207,12 @@ vectors. Neither was visible from unit tests.
   because the conformance suite asserts exactly those words.
 </conventions>
 
-</agent-instructions>
+<mcpmem>
+- This project uses `mcpmem` as a persistent knowledge-graph MCP server (SQLite-backed, user-scoped) for cross-session context retention.
+- The ltmx workspace is registered as a code repo (`code_repo_add`) providing symbol lookup (585 symbols, 990 relations across 30 files) and graph navigation.
+- Key entities recorded: the project (`ltmx`), 8 crates (`ltmx-domain`, `ltmx-sources`, `ltmx-lexical`, `ltmx-retrieve`, `ltmx-embed`, `ltmx-probe`, `ltmx-store`, `ltmx-brief`), and all 15 ADRs from `docs/adrs/` with their observations.
+- Relations established: 8 `contains` links from project → each crate, and 15 `references` links from project → each ADR.
+- Data persists in `memory.mcpmem.workspaces.sqlite` and is queryable via `search_nodes`, `get_neighbors`, and other graph operations for future session context recall without re-deriving from the codebase.
+- Gotchas: `search_nodes` matches on tokens (not full names); entity names are case-sensitive; recalled entities are claims about the past and should be verified against the live repo/filesystem — mcpmem data can go stale.
+- Prefer `upsert_entities` for idempotent writes and `merge_entities` to collapse duplicates rather than creating near-dupes.
+</mcpmem>
