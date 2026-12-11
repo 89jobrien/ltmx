@@ -1,0 +1,12 @@
+name: CI
+
+on:
+  push:
+    branches: [main, develop, master]
+  pull_request:
+
+jobs:
+  ci:
+    permissions:
+      contents: read
+    uses: 89jobrien/.github/.github/workflows/ci.yml@main

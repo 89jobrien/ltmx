@@ -1,0 +1,40 @@
+rust:
+  - changed-files:
+      - any-glob-to-any-file: ["crates/**"]
+ltmx-brief:
+  - changed-files:
+      - any-glob-to-any-file: ["crates/ltmx-brief/**"]
+ltmx-domain:
+  - changed-files:
+      - any-glob-to-any-file: ["crates/ltmx-domain/**"]
+ltmx-embed:
+  - changed-files:
+      - any-glob-to-any-file: ["crates/ltmx-embed/**"]
+ltmx-lexical:
+  - changed-files:
+      - any-glob-to-any-file: ["crates/ltmx-lexical/**"]
+ltmx-probe:
+  - changed-files:
+      - any-glob-to-any-file: ["crates/ltmx-probe/**"]
+ltmx-retrieve:
+  - changed-files:
+      - any-glob-to-any-file: ["crates/ltmx-retrieve/**"]
+ltmx-sources:
+  - changed-files:
+      - any-glob-to-any-file: ["crates/ltmx-sources/**"]
+ltmx-store:
+  - changed-files:
+      - any-glob-to-any-file: ["crates/ltmx-store/**"]
+ci:
+  - changed-files:
+      - any-glob-to-any-file: [".github/workflows/**", ".github/actions/**"]
+docs:
+  - changed-files:
+      - any-glob-to-any-file: ["**/*.md"]
+deps:
+  - changed-files:
+      - any-glob-to-any-file:
+          ["Cargo.toml", "Cargo.lock", "crates/*/Cargo.toml"]
+tests:
+  - changed-files:
+      - any-glob-to-any-file: ["tests/**", "crates/*/tests/**"]
